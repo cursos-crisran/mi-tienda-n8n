@@ -1,10 +1,12 @@
 services:
   api:
     build: .
-    container_name: mi-tienda-api
     ports:
       - "3000:3000"
     volumes:
-      # Persiste los cambios (POST/PUT/DELETE) en el db.json del host
-      - ./db.json:/app/db.json
+      # Volumen con nombre: persiste los cambios y funciona en Coolify
+      - db-data:/app/data
     restart: unless-stopped
+
+volumes:
+  db-data:
