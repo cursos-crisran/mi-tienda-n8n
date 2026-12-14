@@ -1,0 +1,10 @@
+services:
+  api:
+    build: .
+    container_name: mi-tienda-api
+    ports:
+      - "3000:3000"
+    volumes:
+      # Persiste los cambios (POST/PUT/DELETE) en el db.json del host
+      - ./db.json:/app/db.json
+    restart: unless-stopped

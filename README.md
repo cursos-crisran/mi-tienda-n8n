@@ -14,3 +14,11 @@ El objetivo de este proyecto es crear una API de una tienda de productos para re
 npm install
 npm run start
 ```
+
+## Docker
+
+```bash
+docker compose up -d --build
+```
+
+La API queda en http://localhost:3000. Los cambios se guardan en `db.json`.
